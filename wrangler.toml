@@ -1,3 +1,8 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Variables públicas (el secreto GITHUB_CLIENT_SECRET se guarda aparte, cifrado, en Cloudflare)
+[vars]
+GITHUB_CLIENT_ID = "Iv23liiDSagO5uxLSMNc"
+ALLOWED_DOMAINS = "aaronventura.venturaaron.workers.dev"
